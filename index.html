@@ -2,10 +2,46 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="refresh" content="0; url=privacy-policy.html">
-<title>Star Drifter</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Star Drifter — free browser space shooter</title>
+<meta name="description" content="Star Drifter: a fast one-thumb arcade space shooter. Steer your ship, blast asteroids, chain combos, grab power-ups. Play free in your browser — no install.">
+<meta property="og:title" content="Star Drifter">
+<meta property="og:description" content="Blast asteroids, chain combos, beat your best. Play free in your browser.">
+<meta property="og:image" content="https://benlirio.com/star-drifter-site/screenshot.png">
+<style>
+  :root { color-scheme: dark; }
+  * { margin: 0; box-sizing: border-box; }
+  body {
+    background: #0a0d17; color: #e8edf7;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    min-height: 100vh; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; text-align: center;
+    padding: 32px 20px; gap: 20px;
+  }
+  h1 {
+    font-size: clamp(2.2rem, 8vw, 3.6rem); letter-spacing: 0.12em;
+    color: #4dd9ff; text-shadow: 0 0 24px rgba(77, 217, 255, 0.45);
+  }
+  p.tag { font-size: 1.15rem; color: #aab6cc; max-width: 34rem; line-height: 1.5; }
+  a.play {
+    display: inline-block; padding: 18px 44px; border-radius: 12px;
+    background: linear-gradient(180deg, #35c4f2, #1e8ec4); color: #041019;
+    font-size: 1.35rem; font-weight: 700; text-decoration: none;
+    letter-spacing: 0.04em; box-shadow: 0 6px 26px rgba(53, 196, 242, 0.4);
+  }
+  a.play:hover { filter: brightness(1.1); }
+  img.shot { max-width: min(640px, 92vw); border-radius: 12px; border: 1px solid #223; }
+  .links { color: #7787a0; font-size: 0.9rem; }
+  .links a { color: #7fb8d9; }
+</style>
 </head>
 <body>
-<p><a href="privacy-policy.html">Star Drifter — Privacy Policy</a></p>
+  <h1>STAR DRIFTER</h1>
+  <p class="tag">A fast one-thumb space shooter. Steer with a touch, blast asteroids,
+  chain combos, grab shields and triple-shots — and try to beat your best run.</p>
+  <a class="play" href="play/">▶ PLAY IN YOUR BROWSER</a>
+  <img class="shot" src="screenshot.png" alt="Star Drifter gameplay — a ship blasting asteroids in deep space">
+  <p class="links">Free, no ads, no tracking. Android version coming to Google Play.<br>
+  <a href="privacy-policy.html">Privacy policy</a></p>
 </body>
 </html>
